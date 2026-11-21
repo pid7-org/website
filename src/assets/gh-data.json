@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-14T22:40:12.218Z",
+  "generated_at": "2026-11-21T23:32:08.342Z",
   "start_date": "2024-09-01",
-  "end_date": "2026-11-14",
+  "end_date": "2026-11-21",
   "repos_count": 5,
-  "total_net_loc": 93656,
+  "total_net_loc": 94374,
   "cadence": {
-    "total_commits": 2006,
+    "total_commits": 2022,
     "total_prs": 46,
-    "total_releases": 63,
-    "monthly_avg_commits": 74,
+    "total_releases": 64,
+    "monthly_avg_commits": 75,
     "merge_rate_pct": 96
   },
   "top_repos": [
@@ -16,10 +16,10 @@
       "name": "turbofox",
       "nameWithOwner": "pid7-org/turbofox",
       "url": "https://github.com/pid7-org/turbofox",
-      "commits": 913,
-      "additions": 116187,
-      "deletions": 95312,
-      "net_loc": 20875,
+      "commits": 914,
+      "additions": 116240,
+      "deletions": 95319,
+      "net_loc": 20921,
       "primaryLanguage": "Rust",
       "primaryColor": "#dea584"
     },
@@ -49,10 +49,10 @@
       "name": "website",
       "nameWithOwner": "pid7-org/website",
       "url": "https://github.com/pid7-org/website",
-      "commits": 231,
-      "additions": 44490,
-      "deletions": 22664,
-      "net_loc": 21826,
+      "commits": 245,
+      "additions": 45568,
+      "deletions": 23070,
+      "net_loc": 22498,
       "primaryLanguage": "TypeScript",
       "primaryColor": "#3178c6"
     },
@@ -113,9 +113,9 @@
       "month": "2026-11",
       "label": "Nov",
       "year": 2026,
-      "additions": 41393,
-      "deletions": 26554,
-      "net": 14839
+      "additions": 42524,
+      "deletions": 26967,
+      "net": 15557
     }
   ],
   "cumulative_commits": [
@@ -462,10 +462,10 @@
       "interval_delta": 296
     },
     {
-      "date": "2026-11-14",
+      "date": "2026-11-21",
       "label": "Nov '26",
-      "cumulative": 2006,
-      "interval_delta": 69
+      "cumulative": 2022,
+      "interval_delta": 85
     }
   ],
   "activity": {
@@ -8510,14 +8510,84 @@
       "total": 11
     },
     "2026-11-14": {
-      "commits": 33,
+      "commits": 34,
       "pull_requests": 0,
       "issues": 0,
       "discussions": 0,
       "releases": 1,
-      "additions": 5475,
-      "deletions": 4125,
-      "total": 34
+      "additions": 5522,
+      "deletions": 4172,
+      "total": 35
+    },
+    "2026-11-15": {
+      "commits": 15,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 1,
+      "additions": 1084,
+      "deletions": 366,
+      "total": 16
+    },
+    "2026-11-16": {
+      "commits": 0,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 0,
+      "additions": 0,
+      "deletions": 0,
+      "total": 0
+    },
+    "2026-11-17": {
+      "commits": 0,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 0,
+      "additions": 0,
+      "deletions": 0,
+      "total": 0
+    },
+    "2026-11-18": {
+      "commits": 0,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 0,
+      "additions": 0,
+      "deletions": 0,
+      "total": 0
+    },
+    "2026-11-19": {
+      "commits": 0,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 0,
+      "additions": 0,
+      "deletions": 0,
+      "total": 0
+    },
+    "2026-11-20": {
+      "commits": 0,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 0,
+      "additions": 0,
+      "deletions": 0,
+      "total": 0
+    },
+    "2026-11-21": {
+      "commits": 0,
+      "pull_requests": 0,
+      "issues": 0,
+      "discussions": 0,
+      "releases": 0,
+      "additions": 0,
+      "deletions": 0,
+      "total": 0
     }
   },
   "projects": [
@@ -8530,8 +8600,8 @@
       "forks": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "commits": 913,
-      "releases": 8,
+      "commits": 914,
+      "releases": 9,
       "latestRelease": {
         "tagName": "v0.0.302",
         "publishedAt": "2026-11-14T10:52:42Z",
@@ -8540,7 +8610,7 @@
       "bannerUrl": "https://raw.githubusercontent.com/pid7-org/turbofox/master/assets/banner.jpg",
       "pullRequests": 1,
       "issues": 7,
-      "contributions": 929
+      "contributions": 931
     },
     {
       "name": "frozen-core",
@@ -8614,17 +8684,17 @@
       "forks": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "commits": 231,
-      "releases": 3,
+      "commits": 245,
+      "releases": 4,
       "latestRelease": {
-        "tagName": "v2.0.0",
-        "publishedAt": "2026-11-03T19:42:05Z",
-        "url": "https://github.com/pid7-org/website/releases/tag/v2.0.0"
+        "tagName": "v3.0.0",
+        "publishedAt": "2026-11-15T16:10:42Z",
+        "url": "https://github.com/pid7-org/website/releases/tag/v3.0.0"
       },
       "bannerUrl": null,
       "pullRequests": 0,
       "issues": 0,
-      "contributions": 234
+      "contributions": 249
     }
   ],
   "languages": [
@@ -8632,49 +8702,49 @@
       "name": "Rust",
       "color": "#dea584",
       "bytes": 1614475,
-      "percentage": 72.13
+      "percentage": 71.48
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "bytes": 182525,
-      "percentage": 8.15
+      "bytes": 195769,
+      "percentage": 8.67
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "bytes": 158239,
-      "percentage": 7.07
+      "percentage": 7.01
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 122263,
-      "percentage": 5.46
+      "percentage": 5.41
+    },
+    {
+      "name": "Astro",
+      "color": "#ff5a03",
+      "bytes": 74530,
+      "percentage": 3.3
     },
     {
       "name": "Shell",
       "color": "#89e051",
       "bytes": 70926,
-      "percentage": 3.17
+      "percentage": 3.14
     },
     {
-      "name": "Astro",
-      "color": "#ff5a03",
-      "bytes": 69330,
-      "percentage": 3.1
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 10277,
+      "percentage": 0.45
     },
     {
       "name": "HCL",
       "color": "#844FBA",
       "bytes": 8688,
-      "percentage": 0.39
-    },
-    {
-      "name": "CSS",
-      "color": "#663399",
-      "bytes": 8337,
-      "percentage": 0.37
+      "percentage": 0.38
     },
     {
       "name": "Nix",
